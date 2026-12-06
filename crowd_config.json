@@ -1,0 +1,124 @@
+{
+  "height_m": 3.5,
+  "cylinder_radius_m": 0.24,
+  "uav_envelope_m": 0.4,
+  "planner_margin_m": 0.14,
+  "detection_range_m": 3.5,
+  "cruise_z_m": 1.5,
+  "ceiling_com_z_m": 1.95,
+  "floor_free_flight_com_z_m": 0.22,
+  "safety_dt_s": 0.1,
+  "inner_dt_s": 0.02,
+  "rho1": 0.35,
+  "rho2": 0.35,
+  "max_obstacle_speed_mps": 0.45,
+  "max_obstacle_accel_mps2": 0.35,
+  "assumed_center_error_m": 0.045,
+  "assumed_velocity_error_mps": 0.12,
+  "assumed_position_tube_m": 0.025,
+  "assumed_interstep_position_error_m": 0.008,
+  "practical_terminal_radius_P": 0.25,
+  "terminal_assumed_contraction": 0.99,
+  "terminal_assumed_disturbance_P": 0.0015,
+  "backup_horizon_steps": 60,
+  "optimization_horizon_steps": 3,
+  "scan_max_age_s": 0.22,
+  "static": [
+    [
+      -3.05,
+      -0.72
+    ],
+    [
+      -3.65,
+      1.15
+    ],
+    [
+      -1.35,
+      1.55
+    ],
+    [
+      -1.05,
+      -2.55
+    ],
+    [
+      0.1,
+      2.85
+    ],
+    [
+      0.15,
+      -1.55
+    ],
+    [
+      1.65,
+      1.55
+    ],
+    [
+      3.28,
+      0.95
+    ],
+    [
+      3.25,
+      -1.42
+    ],
+    [
+      2.0,
+      -2.85
+    ]
+  ],
+  "moving": [
+    {
+      "center": [
+        -0.75,
+        0.1
+      ],
+      "amplitude": [
+        0,
+        1.05
+      ],
+      "omega": 0.3,
+      "phase": 0
+    },
+    {
+      "center": [
+        0.95,
+        0.0
+      ],
+      "amplitude": [
+        0,
+        1.15
+      ],
+      "omega": 0.37,
+      "phase": 1.7
+    },
+    {
+      "center": [
+        -3.25,
+        -2.4
+      ],
+      "amplitude": [
+        0.5,
+        0
+      ],
+      "omega": 0.65,
+      "phase": 0
+    },
+    {
+      "center": [
+        2.5,
+        2.8
+      ],
+      "amplitude": [
+        0.7,
+        0
+      ],
+      "omega": 0.45,
+      "phase": 0.7
+    }
+  ],
+  "note": "All uncertainty/tube parameters are assumed engineering test values, NOT validated bounds. Obstacle schedule is simulator/evaluator-only; planner uses scans. Protected terminal zones are not assumed to be known static free space. No safety certificate on Gazebo.",
+  "assumed_full_state_tube_P": 0.05,
+  "terminal_check_dwell_s": 0.5,
+  "terminal_assumption_status": "UNVALIDATED: prior wall measured weighted one-step error ~0.1251; assumed disturbance 0.0015 is only a challenge parameter, not a certified bound",
+  "assumed_max_motion_excursion_m": 2.3,
+  "motion_prior_status": "Conditional experimental prior: axis-aligned line and max peak-to-peak displacement 2.30 m; learned center intervals from scans, not guaranteed by fitting. Unresolved tracks use original isotropic motion bounds."
+}

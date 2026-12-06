@@ -1,0 +1,12 @@
+PASS: fixed-limit equivalence, covariance scaling, NIS inflation, tightening monotonicity
+{
+  "recorded_decisions": 476,
+  "radius_min_m": 0.010091536771452395,
+  "radius_mean_m": 0.010516402310165499,
+  "radius_max_m": 0.012209844886663913,
+  "fraction_below_fixed": 1.0,
+  "fixed_nominal_pass": 476,
+  "aca_nominal_pass": 476,
+  "replayed_recovery_pass": 10,
+  "replayed_recovery_checks": 10
+}

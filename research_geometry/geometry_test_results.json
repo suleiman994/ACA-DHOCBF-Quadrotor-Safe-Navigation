@@ -1,0 +1,8 @@
+{
+  "mixed_geometry_exact_examples": "PASS",
+  "robust_residual_random_checks": 2000,
+  "segment_lower_random_checks": 300,
+  "certified_grid_subset_checks": 500,
+  "fixed_map_history_requirement": "PASS",
+  "scope": "offline mathematical unit tests; synthetic certified masks; no Gazebo integration or new mission test"
+}

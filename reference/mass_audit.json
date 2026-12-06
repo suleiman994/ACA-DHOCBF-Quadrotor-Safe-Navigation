@@ -1,0 +1,197 @@
+{
+  "scope": "Nominal rigid assembly from source SDF; rotating joints, drag, actual payload attachment, SDFormat include resolution and contact not validated. Loaded assumes centered payload contacting cup bottom at -0.20 m.",
+  "official_base_mass_kg": 2.0643076923076924,
+  "links": [
+    {
+      "name": "base_link",
+      "mass_kg": 2.0,
+      "com_base_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotor_0",
+      "mass_kg": 0.016076923076923075,
+      "com_base_m": [
+        0.174,
+        -0.174,
+        0.06
+      ]
+    },
+    {
+      "name": "rotor_1",
+      "mass_kg": 0.016076923076923075,
+      "com_base_m": [
+        -0.174,
+        0.174,
+        0.06
+      ]
+    },
+    {
+      "name": "rotor_2",
+      "mass_kg": 0.016076923076923075,
+      "com_base_m": [
+        0.174,
+        0.174,
+        0.06
+      ]
+    },
+    {
+      "name": "rotor_3",
+      "mass_kg": 0.016076923076923075,
+      "com_base_m": [
+        -0.174,
+        -0.174,
+        0.06
+      ]
+    },
+    {
+      "name": "camera_link",
+      "mass_kg": 0.061,
+      "com_base_m": [
+        0.12358,
+        0.0,
+        0.256
+      ]
+    },
+    {
+      "name": "down_camera_link",
+      "mass_kg": 0.05,
+      "com_base_m": [
+        0.09,
+        0.0,
+        -0.065
+      ]
+    },
+    {
+      "name": "lidar3d_link",
+      "mass_kg": 0.15,
+      "com_base_m": [
+        0.0,
+        0.0,
+        0.32
+      ]
+    },
+    {
+      "name": "vacuum_link",
+      "mass_kg": 0.07,
+      "com_base_m": [
+        0.0,
+        0.0,
+        -0.15
+      ]
+    }
+  ],
+  "unloaded": {
+    "mass_kg": 2.3953076923076924,
+    "com_base_link_m": [
+      0.005025817784771508,
+      0.0,
+      0.022429043964160695
+    ],
+    "inertia_about_com_kg_m2": [
+      [
+        0.044072439071237736,
+        0.0,
+        -0.0013673159257227268
+      ],
+      [
+        0.0,
+        0.04541091587768134,
+        0.0
+      ],
+      [
+        -0.0013673159257227268,
+        0.0,
+        0.0455544459101001
+      ]
+    ],
+    "principal_inertias": [
+      0.04325824510501535,
+      0.04541091587768135,
+      0.04636863987632249
+    ],
+    "hover_rad_s": 828.9687755808471,
+    "thrust_to_weight": 1.4552032468666112
+  },
+  "loaded_assumed": {
+    "mass_kg": 2.4953076923076924,
+    "com_base_link_m": [
+      0.004824407040907549,
+      0.0,
+      0.012513271062609818
+    ],
+    "inertia_about_com_kg_m2": [
+      [
+        0.05002337389668661,
+        0.0,
+        -0.0014866857679052992
+      ],
+      [
+        0.0,
+        0.05136427536220094,
+        0.0
+      ],
+      [
+        -0.0014866857679052992,
+        0.0,
+        0.045663537235837486
+      ]
+    ],
+    "principal_inertias": [
+      0.045204842578381255,
+      0.050482068554142834,
+      0.05136427536220093
+    ],
+    "hover_rad_s": 846.0958610778216,
+    "thrust_to_weight": 1.3968856593661765
+  },
+  "previous_python": {
+    "mass_kg": 2.3953,
+    "com_m": [
+      0.003773,
+      0.000626,
+      0.008756
+    ],
+    "inertia_kg_m2": [
+      [
+        0.043796,
+        -3.9e-05,
+        -0.001656
+      ],
+      [
+        -3.9e-05,
+        0.044757,
+        0.000208
+      ],
+      [
+        -0.001656,
+        0.000208,
+        0.045205
+      ]
+    ]
+  },
+  "motor": {
+    "k_f": 8.54858e-06,
+    "moment_constant_m": 0.016,
+    "k_m": 1.3677728e-07,
+    "max_rad_s": 1000,
+    "tau_up_s": 0.0125,
+    "tau_down_s": 0.025,
+    "rotor_drag_coefficient": 8.06428e-05,
+    "rolling_moment_coefficient": 1e-06,
+    "rotor_velocity_slowdown_sim": 10
+  },
+  "sensor_rates_hz": {
+    "IMU": 250,
+    "navsat": 30,
+    "magnetometer": 100,
+    "barometer": 50,
+    "front_rgb": 30,
+    "front_depth": 30,
+    "down_rgb": 30,
+    "lidar3d": 10
+  }
+}

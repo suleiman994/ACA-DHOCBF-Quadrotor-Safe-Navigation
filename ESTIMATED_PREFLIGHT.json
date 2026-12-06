@@ -1,0 +1,159 @@
+{
+  "gazebo_tested": false,
+  "synthetic_fusion_position_error_m": 0.003844089437285341,
+  "scenarios": {
+    "S0": {
+      "home": [
+        -3.5,
+        -1.5
+      ],
+      "obstacles": 14,
+      "home_clearance_m": 0.2604998611882181,
+      "direct_AB_blocked": true,
+      "paths": [
+        {
+          "length_m": 2.9660401234031157,
+          "min_clearance_m": 0.18547306747341652
+        },
+        {
+          "length_m": 5.270258524294862,
+          "min_clearance_m": 0.20202066853745304
+        },
+        {
+          "length_m": 8.2979134732368,
+          "min_clearance_m": 0.16459704223126959
+        }
+      ]
+    },
+    "S1": {
+      "home": [
+        -3.6,
+        2.65
+      ],
+      "obstacles": 14,
+      "home_clearance_m": 0.9524174696260025,
+      "direct_AB_blocked": true,
+      "paths": [
+        {
+          "length_m": 3.155977326815604,
+          "min_clearance_m": 0.19476945967444903
+        },
+        {
+          "length_m": 5.361438824548657,
+          "min_clearance_m": 0.17095490274060043
+        },
+        {
+          "length_m": 8.370765269630462,
+          "min_clearance_m": 0.17897337591866347
+        }
+      ]
+    },
+    "S2": {
+      "home": [
+        -3.65,
+        -2.8
+      ],
+      "obstacles": 12,
+      "home_clearance_m": 0.9500000000000001,
+      "direct_AB_blocked": true,
+      "paths": [
+        {
+          "length_m": 3.284359933115309,
+          "min_clearance_m": 0.1900042747116284
+        },
+        {
+          "length_m": 9.887898117633666,
+          "min_clearance_m": 0.16370967265189207
+        },
+        {
+          "length_m": 9.649886725693765,
+          "min_clearance_m": 0.15739687512612355
+        }
+      ]
+    },
+    "S3": {
+      "home": [
+        -3.55,
+        2.85
+      ],
+      "obstacles": 12,
+      "home_clearance_m": 1.3025624189766636,
+      "direct_AB_blocked": true,
+      "paths": [
+        {
+          "length_m": 3.3458270361075106,
+          "min_clearance_m": 0.1925934536839098
+        },
+        {
+          "length_m": 9.729354038758792,
+          "min_clearance_m": 0.17544020167725716
+        },
+        {
+          "length_m": 8.595643733761836,
+          "min_clearance_m": 0.1800008642571166
+        }
+      ]
+    },
+    "S4": {
+      "home": [
+        -3.6,
+        -2.75
+      ],
+      "obstacles": 12,
+      "home_clearance_m": 1.3512496096189501,
+      "direct_AB_blocked": true,
+      "paths": [
+        {
+          "length_m": 3.2071085095515453,
+          "min_clearance_m": 0.1853696882636886
+        },
+        {
+          "length_m": 5.866665759330742,
+          "min_clearance_m": 0.1805911760110427
+        },
+        {
+          "length_m": 6.82441269825874,
+          "min_clearance_m": 0.19452855064398822
+        }
+      ]
+    }
+  },
+  "filter": {
+    "False": {
+      "distance": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": null
+      },
+      "tightened": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": null
+      },
+      "full": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": 0
+      },
+      "full_nlp": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": 0
+      }
+    },
+    "True": {
+      "distance": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": null
+      },
+      "tightened": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": null
+      },
+      "full": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": 0
+      },
+      "full_nlp": {
+        "min_residual": 0.13778749999999998,
+        "backup_horizon": 0
+      }
+    }
+  }
+}

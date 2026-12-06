@@ -1,0 +1,69 @@
+{
+  "status": "OFFLINE_ONLY",
+  "gazebo_tested": false,
+  "certified": false,
+  "worlds": {
+    "crowd": {
+      "max_prescribed_speed": 0.4255,
+      "max_prescribed_acceleration": 0.21125000000000002,
+      "min_sampled_obstacle_center_spacing": 0.7219597836561992,
+      "first_waypoint_available": 63,
+      "first_waypoint_trials": 63,
+      "xml": "direct_crowd_crowd.sdf"
+    },
+    "stress": {
+      "max_prescribed_speed": 0.4255,
+      "max_prescribed_acceleration": 0.21125000000000002,
+      "min_sampled_obstacle_center_spacing": 0.7219597836561992,
+      "first_waypoint_available": 0,
+      "first_waypoint_trials": 0,
+      "xml": "direct_crowd_stress.sdf"
+    },
+    "outage": {
+      "max_prescribed_speed": 0.4255,
+      "max_prescribed_acceleration": 0.21125000000000002,
+      "min_sampled_obstacle_center_spacing": 0.7219597836561992,
+      "first_waypoint_available": 0,
+      "first_waypoint_trials": 0,
+      "xml": "direct_crowd_outage.sdf"
+    },
+    "near_start": {
+      "max_prescribed_speed": 0.4255,
+      "max_prescribed_acceleration": 0.157435,
+      "min_sampled_obstacle_center_spacing": 0.7219597836561992,
+      "first_waypoint_available": 0,
+      "first_waypoint_trials": 0,
+      "xml": "direct_crowd_near_start.sdf"
+    },
+    "initial_recovery": {
+      "max_prescribed_speed": 0.4255,
+      "max_prescribed_acceleration": 0.157435,
+      "min_sampled_obstacle_center_spacing": 0.7219597836561992,
+      "first_waypoint_available": 0,
+      "first_waypoint_trials": 0,
+      "xml": "direct_crowd_initial_recovery.sdf"
+    }
+  },
+  "synthetic_lidar": {
+    "center_error_m": 2.7962868428381554e-13,
+    "tracks": 1
+  },
+  "full_state_filter": {
+    "hover_barrier": "PASS",
+    "altitude_rejections": "PASS",
+    "nominal_backup_candidate": "PASS",
+    "nonlinear_optimizer_smoke": "PASS",
+    "state_dimensions": 17,
+    "motor_inputs": 4,
+    "linear_contraction": 0.9899889532621589
+  },
+  "terminal_conditional_budget": {
+    "radius": 0.25,
+    "assumed_eta": 0.99,
+    "assumed_w": 0.0015,
+    "allowed_w": 0.0025000000000000022,
+    "arithmetic_condition": true,
+    "verified_on_gazebo": false,
+    "previous_wall_observed_error_reference": 0.1251
+  }
+}

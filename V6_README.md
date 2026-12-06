@@ -1,0 +1,11 @@
+# X500 Crowd V6 — one experimental pilot
+
+Requires the working V5 installation in X500_V1_FullDynamics. Overlay only the files in this archive. Run `bash run_my_framework.sh` from the project root. Default output is `runs/CROWD_MY_FRAMEWORK_V6`. Existing V5 results remain untouched.
+
+## Changes
+- Keep the absolute start time of a space-time route. Replan on new goal, expiry, tracking error >0.55 m, or invalidated nominal edges within the next 2 s. Keep scheduled waiting until its time expires; expose only the moving prefix to recovery candidate generation. Straight, checked two-edge lookahead is allowed up to 0.75 m. These are nominal planner heuristics, not robust motion certificates.
+- The progress NLP now predicts 12 safety intervals (1.2 s), four acceleration blocks of 0.3 s, 12 decision variables. At every 0.1 s interval integrate the original 17-coordinate model with its original inner motor policy. Check the DHOCBF on the first interval and geometric tube constraints on subsequent intervals. Use time-indexed route references in the cost; independently verify the complete prefix and a separately simulated LQR recovery tail. The first interval is executed, and the remaining 11 intervals and tail are stored. On fallback, existing revalidation applies. The separate NMPC-DHOCBF baseline is unchanged and is not run here.
+- New diagnostics record plan start, count, cursor, waiting, and replan trigger. `backup` is the cumulative number of 0.1 s intervals selected by the fallback branch; it may contain a stored acceleration prefix as well as direct LQR commands. Predicting an LQR tail does not increment it.
+
+## Scope
+No changes to environment, motor model, nominal PD, LQR gains, safety margins, altitude constraints, or assumed uncertainty budget. Optimization is a local SLSQP heuristic; convergence, computation deadline, recursive feasibility, terminal invariance, liveness and full mission completion are not guaranteed. Longer horizons can increase computation cost. No V5 raw traces were supplied for this revision. Focused numerical tests passed (see V6_FOCUSED_TESTS.json); no full mission or live Gazebo test was performed. Neither the assumed tube nor terminal set is certified. Do not use on real hardware as a safety guarantee.

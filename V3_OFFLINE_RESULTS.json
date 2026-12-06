@@ -1,0 +1,61 @@
+[
+  {
+    "run": "EST_ABLATION_PILOT",
+    "modes": {
+      "distance": {
+        "accepted": true,
+        "min_residual": 0.09856802497435403,
+        "recovery_steps": null
+      },
+      "tightened": {
+        "accepted": true,
+        "min_residual": 0.07121576600048406,
+        "recovery_steps": null
+      },
+      "full": {
+        "accepted": true,
+        "min_residual": 0.07121576600048406,
+        "recovery_steps": 6
+      },
+      "full_nlp": {
+        "accepted": true,
+        "min_residual": 0.07121576600048406,
+        "recovery_steps": 6
+      }
+    }
+  },
+  {
+    "run": "EST_ABLATION_STARTUP_V2",
+    "modes": {
+      "distance": {
+        "accepted": true,
+        "min_residual": 0.09694623461292463,
+        "recovery_steps": null
+      },
+      "tightened": {
+        "accepted": true,
+        "min_residual": 0.06671447608436444,
+        "recovery_steps": null
+      },
+      "full": {
+        "accepted": true,
+        "min_residual": 0.06671447608436444,
+        "recovery_steps": 6
+      },
+      "full_nlp": {
+        "accepted": true,
+        "min_residual": 0.06671447608436444,
+        "recovery_steps": 6
+      }
+    }
+  },
+  {
+    "model_only_takeoff": {
+      "completed": true,
+      "steps": 26,
+      "goal_error_m": 0.05556744930716411,
+      "min_residual": 0.06575462258648147,
+      "min_map_clearance_m": 0.19812490306316766
+    }
+  }
+]

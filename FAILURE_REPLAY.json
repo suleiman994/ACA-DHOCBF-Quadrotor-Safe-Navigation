@@ -1,0 +1,211 @@
+{
+  "scan_replay": [
+    {
+      "trial": "crowd_PD_robust_r01",
+      "stamp": 2.0,
+      "tracks": 6,
+      "max_nearest_center_error": 0.02575000170620669,
+      "base_pose_time_error_s": 0.0009999999999998899
+    },
+    {
+      "trial": "stress_PD_hocbf_r01",
+      "stamp": 2.1,
+      "tracks": 6,
+      "max_nearest_center_error": 0.007827331271823576,
+      "base_pose_time_error_s": 0.0009999999999998899
+    },
+    {
+      "trial": "stress_PD_nominal_r01",
+      "stamp": 2.1,
+      "tracks": 6,
+      "max_nearest_center_error": 0.007827331271823576,
+      "base_pose_time_error_s": 0.0009999999999998899
+    },
+    {
+      "trial": "stress_PD_nominal_r01",
+      "stamp": 3.1,
+      "tracks": 6,
+      "max_nearest_center_error": 0.008753846516838665,
+      "base_pose_time_error_s": 0.0009999999999998899
+    },
+    {
+      "trial": "stress_PD_nominal_r01",
+      "stamp": 4.1,
+      "tracks": 5,
+      "max_nearest_center_error": 0.008753671152669564,
+      "base_pose_time_error_s": 0.001000000000000334
+    },
+    {
+      "trial": "stress_PD_nominal_r01",
+      "stamp": 5.1,
+      "tracks": 5,
+      "max_nearest_center_error": 0.00875367115768216,
+      "base_pose_time_error_s": 0.001000000000000334
+    }
+  ],
+  "takeoff_replay": [
+    {
+      "tracks": "empty",
+      "mode": "hocbf",
+      "nominal": {
+        "constraint": "x_lower:psi2",
+        "residual": 0.10166656626150775,
+        "prediction_offset_s": 0.0,
+        "violations": 0
+      },
+      "result": "accepted",
+      "backup_horizon": null
+    },
+    {
+      "tracks": "empty",
+      "mode": "robust",
+      "nominal": {
+        "constraint": "x_lower:psi2",
+        "residual": 0.10166656626150775,
+        "prediction_offset_s": 0.0,
+        "violations": 0
+      },
+      "result": "accepted",
+      "backup_horizon": 6
+    },
+    {
+      "tracks": "oracle_debug_only",
+      "mode": "hocbf",
+      "nominal": {
+        "constraint": "track_12:psi2",
+        "residual": -0.045141646373187266,
+        "prediction_offset_s": 0.0,
+        "violations": 2
+      },
+      "result": "NO_ADMISSIBLE_CONTROL_OR_STORED_BACKUP",
+      "diagnostics": [
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646373187266,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646372186595,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.04514164637207149,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646372701544,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646370788824,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045577369292930436,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045235683213760286,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.04488332254610733,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        }
+      ]
+    },
+    {
+      "tracks": "oracle_debug_only",
+      "mode": "robust",
+      "nominal": {
+        "constraint": "track_12:psi2",
+        "residual": -0.045141646373187266,
+        "prediction_offset_s": 0.0,
+        "violations": 2
+      },
+      "result": "STORED_BACKUP_INVALIDATED",
+      "diagnostics": [
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646373187266,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646372186595,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.04514164637207149,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646372701544,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045141646370788824,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045577369292930436,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.045235683213760286,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        },
+        {
+          "stage": "immediate",
+          "constraint": "track_12:psi2",
+          "residual": -0.04488332254610733,
+          "prediction_offset_s": 0.0,
+          "violations": 2
+        }
+      ]
+    }
+  ],
+  "warning": "Raw scan replay uses nearest logged base pose; oracle debug is not a planner input or validation of online perception."
+}

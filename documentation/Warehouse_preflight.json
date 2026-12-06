@@ -1,0 +1,241 @@
+{
+  "scenario": "SWHL",
+  "home": [
+    -6.5,
+    4.2
+  ],
+  "pickup": [
+    -5.8,
+    -3.9
+  ],
+  "place": [
+    6.4,
+    3.8
+  ],
+  "height_m": 3.5,
+  "room_half_extent_m": [
+    8.0,
+    6.0
+  ],
+  "room_dimensions_m": [
+    16.0,
+    12.0
+  ],
+  "workspace_half_extent_m": [
+    7.425,
+    5.525
+  ],
+  "items": [
+    {
+      "name": "west_upper_rack",
+      "x": -4.25,
+      "y": 1.65,
+      "width": 1.05,
+      "depth": 4.0,
+      "appearance": "rack"
+    },
+    {
+      "name": "west_lower_rack",
+      "x": -3.6,
+      "y": -3.65,
+      "width": 1.25,
+      "depth": 2.45,
+      "appearance": "rack"
+    },
+    {
+      "name": "middle_upper_rack",
+      "x": -0.6,
+      "y": 3.25,
+      "width": 1.15,
+      "depth": 3.5,
+      "appearance": "rack"
+    },
+    {
+      "name": "middle_lower_rack",
+      "x": 0.5,
+      "y": -2.05,
+      "width": 1.15,
+      "depth": 4.45,
+      "appearance": "rack"
+    },
+    {
+      "name": "east_upper_rack",
+      "x": 3.65,
+      "y": 2.6,
+      "width": 1.15,
+      "depth": 3.9,
+      "appearance": "rack"
+    },
+    {
+      "name": "east_lower_rack",
+      "x": 4.25,
+      "y": -2.9,
+      "width": 1.15,
+      "depth": 2.7,
+      "appearance": "rack"
+    },
+    {
+      "name": "north_cartons",
+      "x": -2.35,
+      "y": 4.85,
+      "width": 1.5,
+      "depth": 0.75,
+      "appearance": "cartons"
+    },
+    {
+      "name": "south_cartons",
+      "x": -1.4,
+      "y": -4.85,
+      "width": 1.2,
+      "depth": 0.8,
+      "appearance": "cartons"
+    },
+    {
+      "name": "east_pallet_stack",
+      "x": 6.2,
+      "y": -0.65,
+      "width": 1.4,
+      "depth": 1.15,
+      "appearance": "cartons"
+    },
+    {
+      "name": "west_pallet_stack",
+      "x": -5.85,
+      "y": -0.5,
+      "width": 0.85,
+      "depth": 1.25,
+      "appearance": "cartons"
+    },
+    {
+      "name": "north_east_cartons",
+      "x": 5.7,
+      "y": 4.95,
+      "width": 1.25,
+      "depth": 0.6,
+      "appearance": "cartons"
+    }
+  ],
+  "planner_clearance_m": 0.53,
+  "planner_grid_m": 0.06,
+  "map_grid_m": 0.04,
+  "geometry_note": "Loaded rack and carton stack solid-prism approximation. No obstacle truth provided to navigation.",
+  "offline_routes": [
+    {
+      "leg": "home_to_pickup",
+      "route": [
+        [
+          -6.5,
+          4.2
+        ],
+        [
+          -6.915000000000003,
+          -0.5750000000000313
+        ],
+        [
+          -6.7950000000000035,
+          -1.7750000000000234
+        ],
+        [
+          -5.8,
+          -3.9
+        ]
+      ],
+      "path_length_m": 8.345397333612143,
+      "minimum_surface_map_distance_m": 0.5441593750308764,
+      "minimum_true_obstacle_distance_m": 0.5769903882315693
+    },
+    {
+      "leg": "pickup_to_place",
+      "route": [
+        [
+          -5.8,
+          -3.9
+        ],
+        [
+          -4.515000000000018,
+          -1.7750000000000234
+        ],
+        [
+          -0.13500000000004686,
+          0.8049999999999597
+        ],
+        [
+          2.0849999999999387,
+          0.6849999999999605
+        ],
+        [
+          2.924999999999933,
+          0.024999999999964828
+        ],
+        [
+          4.484999999999923,
+          0.024999999999964828
+        ],
+        [
+          6.344999999999912,
+          2.424999999999949
+        ],
+        [
+          6.4,
+          3.8
+        ]
+      ],
+      "path_length_m": 16.830688506601152,
+      "minimum_surface_map_distance_m": 0.5421007687735774,
+      "minimum_true_obstacle_distance_m": 0.563774364572991
+    },
+    {
+      "leg": "place_to_home",
+      "route": [
+        [
+          6.4,
+          3.8
+        ],
+        [
+          4.604999999999922,
+          0.08499999999996444
+        ],
+        [
+          2.9849999999999337,
+          0.024999999999964828
+        ],
+        [
+          1.0049999999999457,
+          0.8049999999999597
+        ],
+        [
+          -1.815000000000036,
+          0.6249999999999609
+        ],
+        [
+          -3.5550000000000246,
+          -0.9950000000000285
+        ],
+        [
+          -5.355000000000013,
+          -1.7150000000000238
+        ],
+        [
+          -6.555000000000005,
+          -1.7150000000000238
+        ],
+        [
+          -6.915000000000003,
+          -1.235000000000027
+        ],
+        [
+          -6.675000000000004,
+          3.86499999999994
+        ],
+        [
+          -6.5,
+          4.2
+        ]
+      ],
+      "path_length_m": 22.300523273757992,
+      "minimum_surface_map_distance_m": 0.5398447186064824,
+      "minimum_true_obstacle_distance_m": 0.5599244818181008
+    }
+  ],
+  "qualification": "Geometry only; complete synthetic obstacle surface map, not a flight result or proof of online feasibility."
+}

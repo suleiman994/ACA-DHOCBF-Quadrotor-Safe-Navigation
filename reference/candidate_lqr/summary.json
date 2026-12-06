@@ -1,0 +1,28 @@
+[
+  {
+    "loaded": false,
+    "mass": 2.3953076923076924,
+    "hover": [
+      840.8555236672287,
+      816.9090831263466,
+      840.855523667229,
+      816.9090831263467
+    ],
+    "linear_mode_contraction": 0.9899889532621572,
+    "linear_modes_contract": true,
+    "nonlinear_gazebo_certificate": false
+  },
+  {
+    "loaded": true,
+    "mass": 2.4953076923076924,
+    "hover": [
+      857.7452925704115,
+      834.2837798611093,
+      857.7452925704116,
+      834.2837798611093
+    ],
+    "linear_mode_contraction": 0.9899234416251707,
+    "linear_modes_contract": true,
+    "nonlinear_gazebo_certificate": false
+  }
+]

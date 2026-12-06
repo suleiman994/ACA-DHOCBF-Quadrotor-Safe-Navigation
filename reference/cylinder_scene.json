@@ -1,0 +1,40 @@
+{
+  "world_name": "research_pickup",
+  "cruise_z_m": 1.5,
+  "home": [
+    -3.5,
+    -1.5
+  ],
+  "pickup": [
+    -2.4,
+    0
+  ],
+  "place": [
+    2.4,
+    0
+  ],
+  "obstacles": [
+    {
+      "name": "cylinder_1",
+      "x": -3.0,
+      "y": -0.82,
+      "radius": 0.22,
+      "height": 2.8
+    },
+    {
+      "name": "cylinder_2",
+      "x": 0.0,
+      "y": 0.0,
+      "radius": 0.3,
+      "height": 2.8
+    },
+    {
+      "name": "cylinder_3",
+      "x": 1.1,
+      "y": -0.33,
+      "radius": 0.25,
+      "height": 2.8
+    }
+  ],
+  "note": "World geometry for evaluation only; do not expose to unknown-obstacle planner. No certified vehicle envelope is assigned."
+}

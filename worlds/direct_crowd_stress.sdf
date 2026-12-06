@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="research_pickup">
+    <physics name="physics" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <gravity>0 0 -9.81</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type="adiabatic" />
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <latitude_deg>47.397742</latitude_deg>
+      <longitude_deg>8.545594</longitude_deg>
+      <elevation>488</elevation>
+      <heading_deg>0</heading_deg>
+    </spherical_coordinates>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact" />
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
+    <plugin filename="gz-sim-air-pressure-system" name="gz::sim::systems::AirPressure" />
+    <plugin filename="gz-sim-navsat-system" name="gz::sim::systems::NavSat" />
+    <plugin filename="gz-sim-magnetometer-system" name="gz::sim::systems::Magnetometer" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <light name="sun" type="directional">
+      <pose>0 0 10 0 0 0</pose>
+      <direction>-0.5 0.1 -1</direction>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <cast_shadows>true</cast_shadows>
+    </light>
+    <model name="ground">
+      <static>true</static>
+      <pose>0 0 -0.05 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>24 24 .1</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>24 24 .1</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.65 .68 .7 1</ambient>
+            <diffuse>.65 .68 .7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <include>
+      <plugin filename="libx500_full_bridge.so" name="x500::FullBridge" />
+      <uri>model://x500_crowd</uri>
+      <name>x500_research</name>
+      <pose>-3.5 -1.5 .24 0 0 0</pose>
+
+    </include>
+    <model name="pickup_tabletop">
+      <static>true</static>
+      <pose>-2.4 0 .725 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.15 .5 .75 1</ambient>
+            <diffuse>.15 .5 .75 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="pickup_pedestal">
+      <static>true</static>
+      <pose>-2.4 0 .35 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.35 .35 .38 1</ambient>
+            <diffuse>.35 .35 .38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="placement_tabletop">
+      <static>true</static>
+      <pose>2.4 0 .725 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.2 .65 .3 1</ambient>
+            <diffuse>.2 .65 .3 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="placement_pedestal">
+      <static>true</static>
+      <pose>2.4 0 .35 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.35 .35 .38 1</ambient>
+            <diffuse>.35 .35 .38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="payload">
+      <static>false</static>
+      <pose>-2.4 0 0.79 0 0 0</pose>
+      <link name="link">
+        <inertial>
+          <mass>0.1</mass>
+          <inertia>
+            <ixx>7.416666666666668e-05</ixx>
+            <iyy>7.416666666666668e-05</iyy>
+            <izz>0.00010666666666666668</izz>
+          </inertia>
+        </inertial>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>.08 .08 .05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>.08 .08 .05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.9 .5 .1 1</ambient>
+            <diffuse>.9 .5 .1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_north">
+      <static>true</static>
+      <pose>0.0 4.5 1.75 0.0 0.0 0.0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>10 0.15 3.5</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10 0.15 3.5</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_south">
+      <static>true</static>
+      <pose>0.0 -4.5 1.75 0.0 0.0 0.0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>10 0.15 3.5</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10 0.15 3.5</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_east">
+      <static>true</static>
+      <pose>5.0 0.0 1.75 0.0 0.0 0.0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.15 9 3.5</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.15 9 3.5</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_west">
+      <static>true</static>
+      <pose>-5.0 0.0 1.75 0.0 0.0 0.0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.15 9 3.5</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.15 9 3.5</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="static_0"><static>true</static><pose>-3.05 -0.72 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_0</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_1"><static>true</static><pose>-3.65 1.15 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_1</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_2"><static>true</static><pose>-1.35 1.55 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_2</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_3"><static>true</static><pose>-1.05 -2.55 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_3</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_4"><static>true</static><pose>0.1 2.85 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_4</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_5"><static>true</static><pose>0.15 -1.55 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_5</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_6"><static>true</static><pose>1.65 1.55 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_6</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_7"><static>true</static><pose>3.28 0.95 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_7</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_8"><static>true</static><pose>3.25 -1.42 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_8</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="static_9"><static>true</static><pose>2.0 -2.85 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.15 0.40 0.82 1</ambient><diffuse>0.15 0.40 0.82 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/static_9</topic><contact><collision>collision</collision></contact></sensor></link></model><model name="moving_0"><static>true</static><pose>-0.75 0.1 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.85 0.18 0.10 1</ambient><diffuse>0.85 0.18 0.10 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/moving_0</topic><contact><collision>collision</collision></contact></sensor></link><plugin filename="libx500_crowd_motion.so" name="x500::CrowdMotion"><cx>-0.75</cx><cy>0.1</cy><ax>0</ax><ay>1.05</ay><omega>0.3</omega><phase>0</phase></plugin></model><model name="moving_1"><static>true</static><pose>0.95 1.1404145320203387 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.85 0.18 0.10 1</ambient><diffuse>0.85 0.18 0.10 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/moving_1</topic><contact><collision>collision</collision></contact></sensor></link><plugin filename="libx500_crowd_motion.so" name="x500::CrowdMotion"><cx>0.95</cx><cy>0.0</cy><ax>0</ax><ay>1.15</ay><omega>0.37</omega><phase>1.7</phase></plugin></model><model name="moving_2"><static>true</static><pose>-3.25 -2.4 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.85 0.18 0.10 1</ambient><diffuse>0.85 0.18 0.10 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/moving_2</topic><contact><collision>collision</collision></contact></sensor></link><plugin filename="libx500_crowd_motion.so" name="x500::CrowdMotion"><cx>-3.25</cx><cy>-2.4</cy><ax>0.5</ax><ay>0</ay><omega>0.65</omega><phase>0</phase></plugin></model><model name="moving_3"><static>true</static><pose>2.950952381066384 2.8 1.75 0 0 0</pose><link name="link"><collision name="collision"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry></collision><visual name="visual"><geometry><cylinder><radius>0.24</radius><length>3.5</length></cylinder></geometry><material><ambient>0.85 0.18 0.10 1</ambient><diffuse>0.85 0.18 0.10 1</diffuse></material></visual><sensor name="contact_sensor" type="contact"><always_on>true</always_on><update_rate>50</update_rate><topic>/research/crowd/contact/moving_3</topic><contact><collision>collision</collision></contact></sensor></link><plugin filename="libx500_crowd_motion.so" name="x500::CrowdMotion"><cx>2.5</cx><cy>2.8</cy><ax>0.7</ax><ay>0</ay><omega>0.45</omega><phase>0.7</phase></plugin></model></world>
+</sdf>

@@ -1,0 +1,224 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "wall_cover_max_distance": 0.20133869542792554,
+  "full_map_geometric_paths": [
+    [
+      [
+        -3.5,
+        -1.5,
+        1.5
+      ],
+      [
+        -3.6232839200155,
+        -1.4432839200154999,
+        1.5
+      ],
+      [
+        -3.814359686495222,
+        -1.1573188267962227,
+        1.5
+      ],
+      [
+        -3.8814565728949875,
+        -0.8199999999999998,
+        1.5
+      ],
+      [
+        -3.814359686495222,
+        -0.4826811732037771,
+        1.5
+      ],
+      [
+        -3.6232839200155,
+        -0.19671607998450003,
+        1.5
+      ],
+      [
+        -3.337318826796223,
+        -0.005640313504778116,
+        1.5
+      ],
+      [
+        -3.0,
+        0.061456572894987405,
+        1.5
+      ],
+      [
+        -2.4,
+        0.0,
+        1.5
+      ]
+    ],
+    [
+      [
+        -2.4,
+        0.0,
+        1.5
+      ],
+      [
+        -0.6232839200154998,
+        1.9232839200154999,
+        1.5
+      ],
+      [
+        -0.33731882679622266,
+        2.114359686495222,
+        1.5
+      ],
+      [
+        5.3973648529162095e-17,
+        2.1814565728949873,
+        1.5
+      ],
+      [
+        0.33731882679622277,
+        2.114359686495222,
+        1.5
+      ],
+      [
+        0.6232839200154999,
+        1.9232839200154999,
+        1.5
+      ],
+      [
+        2.4,
+        0.0,
+        1.5
+      ]
+    ],
+    [
+      [
+        2.4,
+        0.0,
+        1.5
+      ],
+      [
+        0.6232839200154999,
+        1.9232839200154999,
+        1.5
+      ],
+      [
+        0.33731882679622277,
+        2.114359686495222,
+        1.5
+      ],
+      [
+        5.3973648529162095e-17,
+        2.1814565728949873,
+        1.5
+      ],
+      [
+        -0.33731882679622266,
+        2.114359686495222,
+        1.5
+      ],
+      [
+        -0.6232839200154998,
+        1.9232839200154999,
+        1.5
+      ],
+      [
+        -2.3767160799845004,
+        -1.4432839200154999,
+        1.5
+      ],
+      [
+        -2.662681173203777,
+        -1.6343596864952217,
+        1.5
+      ],
+      [
+        -3.0,
+        -1.7014565728949873,
+        1.5
+      ],
+      [
+        -3.3373188267962233,
+        -1.6343596864952215,
+        1.5
+      ],
+      [
+        -3.5,
+        -1.5,
+        1.5
+      ]
+    ]
+  ],
+  "terminal": [
+    {
+      "loaded": false,
+      "rho_linear": 0.9899889532621589,
+      "nominal_radius_P": 2.0678821392029616e-06,
+      "nominal_position_radius_m": 1.2078724426904053e-07,
+      "conditional_max_weighted_disturbance": 1.035083237195389e-08,
+      "practical_radius_P": 0.25,
+      "practical_samples": 200,
+      "practical_sample_exits": 0,
+      "max_sampled_ratio": 0.9540963162071615
+    },
+    {
+      "loaded": true,
+      "rho_linear": 0.9899234416251727,
+      "nominal_radius_P": 2.2243211928054862e-06,
+      "nominal_position_radius_m": 1.299247809309409e-07,
+      "conditional_max_weighted_disturbance": 1.1206751171835164e-08,
+      "practical_radius_P": 0.25,
+      "practical_samples": 200,
+      "practical_sample_exits": 0,
+      "max_sampled_ratio": 0.9467356825283063
+    }
+  ],
+  "loaded_leg_nominal_replays": [
+    {
+      "mode": "nominal",
+      "scenario": "wall",
+      "status": "goal",
+      "outer_steps": 116,
+      "interventions": 0,
+      "backup_cycles": 0,
+      "min_sampled_geometry_clearance_m": 0.33103043014832145,
+      "stress_start_step": null
+    },
+    {
+      "mode": "nominal",
+      "scenario": "stress",
+      "status": "envelope abort",
+      "outer_steps": 28,
+      "interventions": 0,
+      "backup_cycles": 0,
+      "min_sampled_geometry_clearance_m": 0.14673611844178258,
+      "stress_start_step": 19
+    },
+    {
+      "mode": "hocbf",
+      "scenario": "stress",
+      "status": "SAFETY_REJECTION: no admissible action / stored backup",
+      "outer_steps": 24,
+      "interventions": 0,
+      "backup_cycles": 0,
+      "min_sampled_geometry_clearance_m": 0.3958498925455508,
+      "stress_start_step": 19
+    },
+    {
+      "mode": "backup",
+      "scenario": "stress",
+      "status": "goal",
+      "outer_steps": 134,
+      "interventions": 18,
+      "backup_cycles": 0,
+      "min_sampled_geometry_clearance_m": 0.21409086356434137,
+      "stress_start_step": 19
+    },
+    {
+      "mode": "backup",
+      "scenario": "outage",
+      "status": "goal",
+      "outer_steps": 238,
+      "interventions": 120,
+      "backup_cycles": 120,
+      "min_sampled_geometry_clearance_m": 0.3311234628798507,
+      "stress_start_step": null
+    }
+  ],
+  "scope": "No Gazebo evidence; practical set sampling is not certification."
+}

@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(x500_full_bridge LANGUAGES CXX)
+find_package(gz-sim8 REQUIRED)
+find_package(gz-transport13 REQUIRED)
+find_package(gz-msgs10 REQUIRED)
+add_library(x500_full_bridge SHARED src/bridge.cc)
+target_compile_features(x500_full_bridge PRIVATE cxx_std_17)
+target_link_libraries(x500_full_bridge PRIVATE gz-sim8::gz-sim8 gz-transport13::core gz-msgs10::gz-msgs10)

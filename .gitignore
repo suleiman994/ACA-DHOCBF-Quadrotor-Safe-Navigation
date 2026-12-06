@@ -1,0 +1,25 @@
+
+# Python environments
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Raw simulation output
+runs/
+*.log
+*.zip
+*.part_*
+
+# Manuscripts
+*.pdf
+*.tex
+*.bib
+manuscript/
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+

@@ -1,0 +1,54 @@
+{
+  "status": "OFFLINE_PARTIAL_MISSION",
+  "phases": [
+    {
+      "phase": "TAKEOFF",
+      "status": "PASS",
+      "start_error": 1.089943406206568,
+      "end_error": 0.05515025033445009,
+      "duration": 2.5999999999999908,
+      "min_sampled_clearance": 0.257998899129677,
+      "decisions": 26,
+      "backup_cycles": 0,
+      "interventions": 0,
+      "mean_filter_ms": 1.3035364616091383,
+      "max_filter_ms": 1.8732930002443027
+    },
+    {
+      "phase": "PICKUP_NAV",
+      "status": "PASS",
+      "start_error": 1.8609249179136573,
+      "end_error": 0.04373351398340469,
+      "duration": 7.6999999999999735,
+      "min_sampled_clearance": 0.19887941895792338,
+      "decisions": 77,
+      "backup_cycles": 0,
+      "interventions": 0,
+      "mean_filter_ms": 6.265120532553773,
+      "max_filter_ms": 11.841741001262562
+    },
+    {
+      "phase": "PLACE_NAV",
+      "status": "PASS",
+      "start_error": 4.757621331015895,
+      "end_error": 0.04607754162085395,
+      "duration": 39.60000000000055,
+      "min_sampled_clearance": 0.19967842552856485,
+      "decisions": 396,
+      "backup_cycles": 38,
+      "interventions": 44,
+      "mean_filter_ms": 7.01098374238335,
+      "max_filter_ms": 129.68943700070668
+    },
+    {
+      "phase": "HOME_NAV",
+      "status": "NOT_COMPLETED_OFFLINE_STOPPED",
+      "last_logged_simulation_time_s": 130.84,
+      "last_logged_goal_error_m": 5.597,
+      "min_sampled_clearance_reported_m": 0.206,
+      "reason": "Offline test manually stopped before 90-s phase timeout; no return or landing success claim."
+    }
+  ],
+  "gazebo_tested": false,
+  "certified": false
+}

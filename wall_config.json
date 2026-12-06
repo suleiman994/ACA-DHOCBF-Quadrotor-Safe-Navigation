@@ -1,0 +1,16 @@
+{
+  "wall": {"x_min": -0.1, "x_max": 0.1, "y_min": -4.425, "y_max": 1.4, "height": 3.0},
+  "side_gap_m": 3.025,
+  "assumed_envelope_m": 0.4,
+  "common_cover_barrier_radius_m": 0.7,
+  "wall_cover_radius_m": 0.3,
+  "wall_cover_centers_y": [-4.3, -3.95, -3.6, -3.25, -2.9, -2.55, -2.2, -1.85, -1.5, -1.15, -0.8, -0.45, -0.1, 0.25, 0.6, 0.95, 1.3],
+  "nominal_planner_margin_m": 0.14,
+  "stress_planner_margin_m": 0.02,
+  "practical_terminal_radius_P": 0.25,
+  "stress_acceleration_mps2": 2.0,
+  "stress_duration_s": 2.0,
+  "outage_duration_s": 12.0,
+  "recovery_duration_s": 20.0,
+  "note": "Predeclared experimental design, practical terminal set is diagnostic only, no Gazebo certificate. Wall is a box, disk cover is conservative. All previous files remain unchanged."
+}

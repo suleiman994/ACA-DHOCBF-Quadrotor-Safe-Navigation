@@ -1,0 +1,41 @@
+{
+  "status": "OFFLINE_ONLY",
+  "gazebo_tested": false,
+  "certified": false,
+  "scope": "Three horizontal flight legs, ideal hover/load resets, synthetic cylinder-only scans at 5Hz and same prediction plant; no grasp/land/contact validation",
+  "legs": [
+    {
+      "phase": "Home_A",
+      "status": "PASS",
+      "error": "",
+      "steps": 81,
+      "goal_error_m": 0.044957954022870186,
+      "min_sampled_assumed_clearance_m": 0.19713132111026133,
+      "interventions": 1,
+      "backup_cycles": 0,
+      "mean_decision_with_scan_s": 0.0620611356666533
+    },
+    {
+      "phase": "A_B",
+      "status": "PASS",
+      "error": "",
+      "steps": 97,
+      "goal_error_m": 0.048769779797183596,
+      "min_sampled_assumed_clearance_m": 0.19030105137892805,
+      "interventions": 1,
+      "backup_cycles": 0,
+      "mean_decision_with_scan_s": 0.04796066864949437
+    },
+    {
+      "phase": "B_Home",
+      "status": "PASS",
+      "error": "",
+      "steps": 109,
+      "goal_error_m": 0.03218465575155283,
+      "min_sampled_assumed_clearance_m": 0.19373025118174425,
+      "interventions": 1,
+      "backup_cycles": 0,
+      "mean_decision_with_scan_s": 0.04542737734865205
+    }
+  ]
+}

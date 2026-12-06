@@ -1,0 +1,14 @@
+{
+  "status": "OFFLINE_ONLY",
+  "committed_wait_regression": true,
+  "forecast_invalidation_regression": true,
+  "optimization_horizon_s": 1.2,
+  "static_route_nodes": 17,
+  "moving_route_nodes": 13,
+  "all_static_edges_checked": true,
+  "optimization_prefix_verified": true,
+  "stored_suffix_steps": 17,
+  "forced_backup_consumed_one": true,
+  "certified": false,
+  "gazebo_tested": false
+}

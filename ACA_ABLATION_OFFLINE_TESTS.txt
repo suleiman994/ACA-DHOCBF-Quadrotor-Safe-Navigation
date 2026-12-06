@@ -1,0 +1,6 @@
+PASS: fixed-limit equivalence, covariance scaling, NIS inflation, tightening monotonicity
+PASS: cov_only internal policy: full_nlp
+PASS: nis_only internal policy: full_nlp
+PASS: aca_no_recovery internal policy: tightened
+PASS: aca_no_nlp internal policy: full
+PASS: aca_dhocbf internal policy: full_nlp

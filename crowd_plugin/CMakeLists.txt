@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(x500_crowd_motion LANGUAGES CXX)
+find_package(gz-sim8 REQUIRED)
+add_library(x500_crowd_motion SHARED motion.cc)
+target_compile_features(x500_crowd_motion PRIVATE cxx_std_17)
+target_link_libraries(x500_crowd_motion PRIVATE gz-sim8::gz-sim8)

@@ -1,0 +1,11 @@
+{
+  "status": "OFFLINE_ONLY",
+  "static_route_nodes": 17,
+  "moving_route_nodes": 13,
+  "all_static_edges_checked": true,
+  "optimization_prefix_verified": true,
+  "stored_suffix_steps": 21,
+  "forced_backup_consumed_one": true,
+  "certified": false,
+  "gazebo_tested": false
+}

@@ -1,0 +1,16 @@
+{
+  "recorded_state_time_s": 2.641,
+  "old_min_residual": -0.07938240638445462,
+  "new_min_residual": 0.0553166139441301,
+  "recorded_state_immediate_hocbf": "PASS",
+  "recorded_state_full_candidate": "NO_ADMISSIBLE_CONTROL_OR_STORED_BACKUP",
+  "synthetic_ground_preview_ready_s": 10.400000000000007,
+  "synthetic_launch_delay_s": 0.54,
+  "synthetic_takeoff": "PASS",
+  "synthetic_takeoff_completion_s": 13.54,
+  "synthetic_base_altitude_m": 1.55515025033445,
+  "synthetic_backup_executions": 0,
+  "gazebo_tested": false,
+  "mission_tested": false,
+  "certified": false
+}

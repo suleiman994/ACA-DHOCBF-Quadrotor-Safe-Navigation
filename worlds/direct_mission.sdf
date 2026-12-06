@@ -1,0 +1,370 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="research_pickup">
+    <physics name="physics" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <gravity>0 0 -9.81</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type="adiabatic" />
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <latitude_deg>47.397742</latitude_deg>
+      <longitude_deg>8.545594</longitude_deg>
+      <elevation>488</elevation>
+      <heading_deg>0</heading_deg>
+    </spherical_coordinates>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact" />
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
+    <plugin filename="gz-sim-air-pressure-system" name="gz::sim::systems::AirPressure" />
+    <plugin filename="gz-sim-navsat-system" name="gz::sim::systems::NavSat" />
+    <plugin filename="gz-sim-magnetometer-system" name="gz::sim::systems::Magnetometer" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <light name="sun" type="directional">
+      <pose>0 0 10 0 0 0</pose>
+      <direction>-0.5 0.1 -1</direction>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <cast_shadows>true</cast_shadows>
+    </light>
+    <model name="ground">
+      <static>true</static>
+      <pose>0 0 -0.05 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>24 24 .1</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>24 24 .1</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.65 .68 .7 1</ambient>
+            <diffuse>.65 .68 .7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <include>
+      <plugin filename="libx500_full_bridge.so" name="x500::FullBridge" />
+      <uri>model://x500_research</uri>
+      <name>x500_research</name>
+      <pose>-3.5 -1.5 .24 0 0 0</pose>
+
+    </include>
+    <model name="pickup_tabletop">
+      <static>true</static>
+      <pose>-2.4 0 .725 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.15 .5 .75 1</ambient>
+            <diffuse>.15 .5 .75 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="pickup_pedestal">
+      <static>true</static>
+      <pose>-2.4 0 .35 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.35 .35 .38 1</ambient>
+            <diffuse>.35 .35 .38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="placement_tabletop">
+      <static>true</static>
+      <pose>2.4 0 .725 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1 .8 .05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.2 .65 .3 1</ambient>
+            <diffuse>.2 .65 .3 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="placement_pedestal">
+      <static>true</static>
+      <pose>2.4 0 .35 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>.45 .45 .7</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.35 .35 .38 1</ambient>
+            <diffuse>.35 .35 .38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="payload">
+      <static>false</static>
+      <pose>-2.4 0 0.79 0 0 0</pose>
+      <link name="link">
+        <inertial>
+          <mass>0.1</mass>
+          <inertia>
+            <ixx>7.416666666666668e-05</ixx>
+            <iyy>7.416666666666668e-05</iyy>
+            <izz>0.00010666666666666668</izz>
+          </inertia>
+        </inertial>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>.08 .08 .05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>.08 .08 .05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.9 .5 .1 1</ambient>
+            <diffuse>.9 .5 .1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_north">
+      <static>true</static>
+      <pose>0 4.5 1.5 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>10 0.15 3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10 0.15 3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_south">
+      <static>true</static>
+      <pose>0 -4.5 1.5 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>10 0.15 3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10 0.15 3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_east">
+      <static>true</static>
+      <pose>5 0 1.5 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.15 9 3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.15 9 3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_west">
+      <static>true</static>
+      <pose>-5 0 1.5 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.15 9 3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.15 9 3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.75 .78 .82 1</ambient>
+            <diffuse>.75 .78 .82 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cylinder_1">
+      <static>true</static>
+      <pose>-3.0 -0.82 1.4 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.22</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.22</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>.8 .18 .1 1</ambient>
+            <diffuse>.8 .18 .1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cylinder_2">
+      <static>true</static>
+      <pose>0.0 0.0 1.4 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.3</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.3</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>.8 .18 .1 1</ambient>
+            <diffuse>.8 .18 .1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cylinder_3">
+      <static>true</static>
+      <pose>1.1 -0.33 1.4 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.25</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.25</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>.8 .18 .1 1</ambient>
+            <diffuse>.8 .18 .1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

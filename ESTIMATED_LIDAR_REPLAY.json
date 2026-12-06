@@ -1,0 +1,44 @@
+{
+  "recorded_pose": {
+    "scans": 85,
+    "occupied_cells": 528,
+    "paths": [
+      {
+        "found": true,
+        "length_m": 2.9553777049951657,
+        "min_true_clearance_m": 0.18266263364457214
+      },
+      {
+        "found": true,
+        "length_m": 5.282031130296181,
+        "min_true_clearance_m": 0.20192464535629961
+      },
+      {
+        "found": true,
+        "length_m": 8.31883742302039,
+        "min_true_clearance_m": 0.16301663796263843
+      }
+    ]
+  },
+  "synthetically_perturbed_pose": {
+    "scans": 85,
+    "occupied_cells": 808,
+    "paths": [
+      {
+        "found": true,
+        "length_m": 2.9779983037124125,
+        "min_true_clearance_m": 0.1800067750397657
+      },
+      {
+        "found": true,
+        "length_m": 5.3013902512323865,
+        "min_true_clearance_m": 0.2097568927990533
+      },
+      {
+        "found": true,
+        "length_m": 8.363350941182441,
+        "min_true_clearance_m": 0.1726382908376548
+      }
+    ]
+  }
+}

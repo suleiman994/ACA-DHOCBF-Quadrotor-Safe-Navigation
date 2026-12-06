@@ -1,0 +1,12 @@
+{
+  "platform": "Holybro X500 V2 custom research vacuum UAV",
+  "mass": 2.3953, "payload_mass": 0.1, "payload_dimensions": [0.08,0.08,0.05],
+  "arm_length": 0.2461, "rotor_projection": 0.174, "g": 9.81,
+  "kf": 8.54858e-6, "km": 1.36777e-7, "omega_max": 1000.0,
+  "tau_up": 0.0125, "tau_down": 0.025,
+  "J": [[0.043796,-0.000039,-0.001656],[-0.000039,0.044757,0.000208],[-0.001656,0.000208,0.045205]],
+  "com": [0.003773,0.000626,0.008756],
+  "rotor_order_assumed": [[1,1],[-1,1],[-1,-1],[1,-1]], "yaw_signs_assumed": [1,-1,1,-1],
+  "payload_center_assumption": "at unloaded COM, box aligned with body; provisional, not validated against SDF",
+  "source_status": "transcribed from user-provided markdown, original JSON/SDF not available"
+}

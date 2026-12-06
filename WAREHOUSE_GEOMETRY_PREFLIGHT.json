@@ -1,0 +1,141 @@
+{
+  "scenario": "SWH",
+  "home": [
+    -3.65,
+    -1.65
+  ],
+  "pickup": [
+    -2.4,
+    0.0
+  ],
+  "place": [
+    2.4,
+    0.0
+  ],
+  "height_m": 3.5,
+  "items": [
+    {
+      "name": "central_loaded_rack",
+      "x": 0,
+      "y": 0.65,
+      "width": 0.85,
+      "depth": 3.1,
+      "appearance": "rack"
+    },
+    {
+      "name": "south_loaded_rack",
+      "x": 0.25,
+      "y": -2.95,
+      "width": 0.85,
+      "depth": 1.4,
+      "appearance": "rack"
+    },
+    {
+      "name": "west_loaded_rack",
+      "x": -3.55,
+      "y": 1.9,
+      "width": 0.75,
+      "depth": 2.7,
+      "appearance": "rack"
+    },
+    {
+      "name": "east_loaded_rack",
+      "x": 3.55,
+      "y": 1.9,
+      "width": 0.75,
+      "depth": 2.7,
+      "appearance": "rack"
+    },
+    {
+      "name": "southwest_carton_stack",
+      "x": -2.65,
+      "y": -3.0,
+      "width": 1.7,
+      "depth": 0.8,
+      "appearance": "cartons"
+    },
+    {
+      "name": "southeast_carton_stack",
+      "x": 2.7,
+      "y": -3.0,
+      "width": 1.5,
+      "depth": 0.8,
+      "appearance": "cartons"
+    },
+    {
+      "name": "north_pallet_stack",
+      "x": 0.1,
+      "y": 3.45,
+      "width": 1.1,
+      "depth": 0.5,
+      "appearance": "cartons"
+    }
+  ],
+  "planner_clearance_m": 0.53,
+  "planner_grid_m": 0.06,
+  "map_grid_m": 0.04,
+  "geometry_note": "Loaded rack and carton stack solid-prism approximation. No obstacle truth provided to navigation.",
+  "offline_routes": [
+    {
+      "leg": "home_to_pickup",
+      "route": [
+        [
+          -3.65,
+          -1.65
+        ],
+        [
+          -2.4,
+          0.0
+        ]
+      ],
+      "path_length_m": 2.0700241544484452,
+      "minimum_surface_map_distance_m": 0.9156691272740677,
+      "minimum_true_obstacle_distance_m": 0.9498682037218973
+    },
+    {
+      "leg": "pickup_to_place",
+      "route": [
+        [
+          -2.4,
+          0.0
+        ],
+        [
+          -0.6600000000000232,
+          -1.4599999999999977
+        ],
+        [
+          0.7199999999999678,
+          -1.4599999999999977
+        ],
+        [
+          2.4,
+          0.0
+        ]
+      ],
+      "path_length_m": 5.87714553906244,
+      "minimum_surface_map_distance_m": 0.5517157287525358,
+      "minimum_true_obstacle_distance_m": 0.5599999999999976
+    },
+    {
+      "leg": "place_to_home",
+      "route": [
+        [
+          2.4,
+          0.0
+        ],
+        [
+          0.6599999999999682,
+          -1.4599999999999977
+        ],
+        [
+          -3.65,
+          -1.65
+        ]
+      ],
+      "path_length_m": 6.585573143658994,
+      "minimum_surface_map_distance_m": 0.5574372106784983,
+      "minimum_true_obstacle_distance_m": 0.5698062483740076
+    }
+  ],
+  "qualification": "Geometry only; complete synthetic obstacle surface map, not a flight result or proof of online feasibility."
+}

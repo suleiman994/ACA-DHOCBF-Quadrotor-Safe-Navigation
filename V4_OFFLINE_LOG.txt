@@ -1,0 +1,6 @@
+{'phase': 'TAKEOFF', 'status': 'PASS', 'start_error': 1.089943406206568, 'end_error': 0.05515025033445009, 'duration': np.float64(2.5999999999999908), 'min_sampled_clearance': 0.257998899129677, 'decisions': 26, 'backup_cycles': 0, 'interventions': 0, 'mean_filter_ms': np.float64(1.4284219231950164), 'max_filter_ms': 3.5191970000596484}
+PICKUP_NAV 12.34 0.91 strip 2 clear 0.199
+{'phase': 'PICKUP_NAV', 'status': 'PASS', 'start_error': 1.8609249179136573, 'end_error': 0.04373351398340469, 'duration': np.float64(7.6999999999999735), 'min_sampled_clearance': 0.19887941895792338, 'decisions': 77, 'backup_cycles': 0, 'interventions': 0, 'mean_filter_ms': np.float64(6.490572298543003), 'max_filter_ms': 29.36099699945771}
+PLACE_NAV 19.94 4.59 strip 3 clear 0.203
+PLACE_NAV 24.94 4.487 strip 4 clear 0.2
+PLACE_NAV 29.94 4.487 strip 4 clear 0.2

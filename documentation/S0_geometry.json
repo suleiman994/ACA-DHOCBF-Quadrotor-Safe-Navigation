@@ -1,0 +1,106 @@
+{
+  "scenario": "S0",
+  "home": [
+    -3.5,
+    -1.5
+  ],
+  "pickup": [
+    -2.4,
+    0
+  ],
+  "place": [
+    2.4,
+    0
+  ],
+  "room_dimensions_m": [
+    9.85,
+    8.85
+  ],
+  "height_m": 3.5,
+  "items": [
+    {
+      "x": -3.05,
+      "y": -0.72,
+      "radius": 0.24,
+      "name": "cylinder_0"
+    },
+    {
+      "x": -3.65,
+      "y": 1.15,
+      "radius": 0.24,
+      "name": "cylinder_1"
+    },
+    {
+      "x": -1.35,
+      "y": 1.55,
+      "radius": 0.24,
+      "name": "cylinder_2"
+    },
+    {
+      "x": -1.05,
+      "y": -2.55,
+      "radius": 0.24,
+      "name": "cylinder_3"
+    },
+    {
+      "x": 0.1,
+      "y": 2.85,
+      "radius": 0.24,
+      "name": "cylinder_4"
+    },
+    {
+      "x": 0.15,
+      "y": -2.05,
+      "radius": 0.24,
+      "name": "cylinder_5"
+    },
+    {
+      "x": 1.65,
+      "y": 1.55,
+      "radius": 0.24,
+      "name": "cylinder_6"
+    },
+    {
+      "x": 3.28,
+      "y": 0.95,
+      "radius": 0.24,
+      "name": "cylinder_7"
+    },
+    {
+      "x": 3.25,
+      "y": -1.42,
+      "radius": 0.24,
+      "name": "cylinder_8"
+    },
+    {
+      "x": 2.0,
+      "y": -2.85,
+      "radius": 0.24,
+      "name": "cylinder_9"
+    },
+    {
+      "x": -0.75,
+      "y": 0.1,
+      "radius": 0.24,
+      "name": "cylinder_10"
+    },
+    {
+      "x": 0.95,
+      "y": 0.0,
+      "radius": 0.24,
+      "name": "cylinder_11"
+    },
+    {
+      "x": -3.25,
+      "y": -2.4,
+      "radius": 0.24,
+      "name": "cylinder_12"
+    },
+    {
+      "x": 2.5,
+      "y": 2.8,
+      "radius": 0.24,
+      "name": "cylinder_13"
+    }
+  ]
+}

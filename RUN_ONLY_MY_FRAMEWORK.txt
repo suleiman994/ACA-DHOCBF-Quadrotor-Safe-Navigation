@@ -1,0 +1,12 @@
+Install into the already working X500_V1_FullDynamics folder (do not extract into a new project). Stop previous runs with Ctrl+C first.
+
+cd ~/Downloads/X500_V1_FullDynamics
+unzip -o ~/Downloads/X500_Crowd_Progress_Pilot.zip
+bash run_crowd.sh --out runs/CROWD_MY_FRAMEWORK_V3 --suite pilot --repeats 1
+
+Exactly one case: crowd_PD_robust_r01. No PX4, QGC, other Gazebo instance or Play button.
+Use a fresh output name if rerunning. The benchmark skips completed attempts in existing output folders.
+After the run:
+zip -r ~/Downloads/CROWD_MY_FRAMEWORK_V3_RESULTS.zip runs/CROWD_MY_FRAMEWORK_V3
+
+Candidate only; not certified, no claim that the Gazebo mission will succeed. Motion-class priors and limitations: CROWD_PROGRESS_THEORY.md.

@@ -1,0 +1,136 @@
+{
+  "status": "OFFLINE_ONLY",
+  "gazebo_tested": false,
+  "certified": false,
+  "cylinders": 14,
+  "world": "direct_static_crowd_crowd.sdf",
+  "min_cylinder_center_spacing_m": 1.3,
+  "direct_table_route_blocked": true,
+  "geometric_paths": {
+    "Home_A": {
+      "nodes": [
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          -3.0281613067093516,
+          -1.572086725554612
+        ],
+        [
+          -2.6214405537606873,
+          -1.4622867349500734
+        ],
+        [
+          -2.307713265049927,
+          -1.1485594462393134
+        ],
+        [
+          -2.192881107521374,
+          -0.72
+        ],
+        [
+          -2.3077132650499266,
+          -0.291440553760687
+        ],
+        [
+          -2.4,
+          0.0
+        ]
+      ],
+      "length_m": 2.5353300719046032,
+      "min_center_clearance_m": 0.18791327444538786
+    },
+    "A_B": {
+      "nodes": [
+        [
+          -2.4,
+          0.0
+        ],
+        [
+          -1.1785594462393134,
+          -0.6422867349500727
+        ],
+        [
+          -0.7500000000000001,
+          -0.7571188924786261
+        ],
+        [
+          0.7281613067093511,
+          -0.8279132744453878
+        ],
+        [
+          1.1718386932906477,
+          -0.8279132744453881
+        ],
+        [
+          1.5560745811547396,
+          -0.6060745811547399
+        ],
+        [
+          2.4,
+          0.0
+        ]
+      ],
+      "length_m": 5.229913110009787,
+      "min_center_clearance_m": 0.18791327444538786
+    },
+    "B_Home": {
+      "nodes": [
+        [
+          2.4,
+          0.0
+        ],
+        [
+          1.5560745811547396,
+          -0.6060745811547399
+        ],
+        [
+          1.1718386932906477,
+          -0.8279132744453881
+        ],
+        [
+          -2.828161306709352,
+          -1.547913274445388
+        ],
+        [
+          -3.25,
+          -1.542881107521374
+        ],
+        [
+          -3.5,
+          -1.5
+        ]
+      ],
+      "length_m": 6.222487932607723,
+      "min_center_clearance_m": 0.1852082195754302
+    }
+  },
+  "static_scan": {
+    "first_tracks": 6,
+    "retained_after_occlusion": true,
+    "max_nearest_truth_error_m": 4.945805980025055e-12
+  },
+  "unloaded": {
+    "hover_feasible": true,
+    "altitude_rejection": true,
+    "terminal_candidate_compatible": true,
+    "linear_contraction": 0.9899889532621589,
+    "nominal_terminal_radius": 2.0678821392029616e-06,
+    "practical_terminal_radius": 0.25
+  },
+  "loaded": {
+    "hover_feasible": true,
+    "altitude_rejection": true,
+    "terminal_candidate_compatible": true,
+    "linear_contraction": 0.9899234416251727,
+    "nominal_terminal_radius": 2.2243211928054862e-06,
+    "practical_terminal_radius": 0.25
+  },
+  "launch_and_backup": {
+    "grounded_preview": true,
+    "approximate_launch_delay_s": 0.54,
+    "forced_backup_step_feasible": true,
+    "scope": "isolated model test, not actual Gazebo"
+  }
+}
